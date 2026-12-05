@@ -1,6 +1,6 @@
 {
   "statistic": {
-    "completed_notes_count": 1518
+    "completed_notes_count": 1519
   },
   "sub_knowledge_list": [
     "TNotes.docs",
@@ -44,7 +44,8 @@
       "title": "algorithms",
       "completed_notes_count": {
         "26.10": 17,
-        "26.11": 17
+        "26.11": 17,
+        "26.12": 18
       },
       "details": "算法与数据结构 笔记",
       "link": "https://tnotesjs.github.io/TNotes.algorithms/",
