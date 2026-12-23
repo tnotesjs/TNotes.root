@@ -1,6 +1,6 @@
 {
   "statistic": {
-    "completed_notes_count": 1569
+    "completed_notes_count": 1567
   },
   "sub_knowledge_list": [
     "TNotes.docs",
@@ -163,7 +163,7 @@
       "completed_notes_count": {
         "26.10": 19,
         "26.11": 19,
-        "26.12": 29
+        "26.12": 27
       },
       "details": "TNotes 说明文档",
       "link": "https://tnotesjs.github.io/TNotes.docs/",
