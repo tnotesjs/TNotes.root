@@ -1,8 +1,18 @@
 - [x] 0001. TNotes 简介
   - [x] 0028. 根 kb
   - [x] 0014. 分仓库模式
+- [x] 0043. Desk 使用说明入口与快速上手
+  - [x] 0044. Desk 支持的 Markdown 语法
+  - [x] 0045. Desk 扩展语法与组件
+  - [x] 0046. Desk 命令与快捷键
+  - [x] 0047. TNotes CLI 命令参考
+  - [x] 0049. 知识库与笔记配置参考
+  - [x] 0015. Desk Agent
+  - [x] 0016. Desk 本机 MCP
+  - [x] 0018. Desk 终端面板
+  - [x] 0020. Desk 侧栏与置顶
 - [x] 0052. 配置
-  - [ ] 0048. desk 配置
+  - [x] 0048. desk 配置
   - [x] 0011. kb 配置
   - [x] 0051. notes 配置
 - [x] 0006. TNotes 组件
@@ -14,35 +24,14 @@
   - [x] 0005. Discussions
   - [x] 0010. Footprints
 - [x] 0002. TNotes 公式支持
-- [ ] 0043. Desk 使用说明入口与快速上手
-  - [ ] 0044. Desk 支持的 Markdown 语法
-  - [ ] 0045. Desk 扩展语法与组件
-  - [ ] 0046. Desk 命令与快捷键
-  - [ ] 0047. TNotes CLI 命令参考
-  - [ ] 0049. 知识库与笔记配置参考
-- 旧命令专题（完整清单见 0047）
-  - [ ] 0020. build
-  - [ ] 0021. create-notes
-  - [ ] 0018. dev
-  - [ ] 0024. fix-timestamps
-  - [ ] 0026. help
-  - [ ] 0029. preview
-  - [ ] 0030. pull、push、sync
-  - [ ] 0033. sync-scripts
-  - [ ] 0031. update
-  - [ ] 0032. update-completed-count
-- TNotes 笔记书写规范
+- 书写规范
   - [ ] 0037. TNotes 笔记书写规范
   - [ ] 0038. 问题驱动的记笔记模式
   - [x] 0027. emoji 规范
-- TNotes 核心功能的实现
-  - [ ] 0009. 优化搜索配置
-  - [ ] 0023. 处理笨重的 git log 问题（待迁移到 git-notes 中）
-- core 开发工作流
-  - [ ] 0036. core 开发工作流
-- others
+- 其他
   - [x] 0019. 关于作者 Tdahuyou
   - [ ] 0025. Q&A
   - [ ] 0017. 统计知识库近 12 个月每个月的笔记完成数量
-  - [ ] 0034. TNotes.core
-  - [ ] 0035. TNotes 规范
+  - [x] 0035. TNotes 规范
+  - [ ] 0009. 优化搜索配置
+  - [ ] 0023. 处理笨重的 git log 问题（待迁移到 git-notes 中）
