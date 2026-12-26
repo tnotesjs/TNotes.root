@@ -1,4 +1,3 @@
-- [x] 0013. TNotes.algorithms
 - [x] 0012. 学习资料
   - [x] 0001. hello-algo
   - [x] 0002. doocs.leetcode
