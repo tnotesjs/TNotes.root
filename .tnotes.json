@@ -1,6 +1,6 @@
 {
   "statistic": {
-    "completed_notes_count": 1588
+    "completed_notes_count": 1589
   },
   "sub_knowledge_list": [
     "TNotes.docs",
@@ -366,7 +366,7 @@
         "26.09": 557,
         "26.10": 605,
         "26.11": 671,
-        "26.12": 733
+        "26.12": 734
       },
       "details": "Leetcode 刷题笔记",
       "link": "https://tnotesjs.github.io/TNotes.leetcode/",
